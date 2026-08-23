@@ -3,7 +3,7 @@ import { Card } from '../../components/ui/Card';
 import { Button } from '../../components/ui/Button';
 import { Input } from '../../components/ui/Input';
 import api from '../../api/axios';
-import { X, Search } from 'lucide-react';
+import { X } from 'lucide-react';
 
 export const AdminMembers: React.FC = () => {
   const [members, setMembers] = useState<any[]>([]);

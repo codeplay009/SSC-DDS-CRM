@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { useNavigate, Link } from 'react-router-dom';
-import { LogOut, User, Home, FileText, CreditCard, Menu, X, Users, Settings, Download, Upload } from 'lucide-react';
+import { LogOut, User, Home, FileText, Menu, X, Users, Settings, Download, Upload } from 'lucide-react';
 import { Button } from './ui/Button';
 
 export const Navbar: React.FC = () => {

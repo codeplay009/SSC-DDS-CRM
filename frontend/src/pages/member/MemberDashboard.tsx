@@ -7,7 +7,7 @@ import { Upload, Download } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
 
 export const MemberDashboard: React.FC = () => {
-  const { user } = useAuth();
+  const {  } = useAuth();
   const navigate = useNavigate();
   const [profile, setProfile] = useState<any>(null);
   const [history, setHistory] = useState<{ deposits: any[], withdrawals: any[] }>({ deposits: [], withdrawals: [] });
